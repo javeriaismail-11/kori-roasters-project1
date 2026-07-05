@@ -1,0 +1,44 @@
+<svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="originTitle">
+  <title id="originTitle">A line illustration of a coffee branch with leaves and ripe cherries</title>
+  <rect width="600" height="400" fill="#EFE2CC"/>
+
+  <!-- main stem -->
+  <path d="M120 340 C200 300, 260 250, 300 190 C340 130, 400 90, 470 70"
+        fill="none" stroke="#2E1B12" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- leaves, refined pointed shape -->
+  <g fill="#6E7F54" stroke="#2E1B12" stroke-width="1.5">
+    <path d="M240 250 C210 230, 205 190, 235 165 C255 195, 258 230, 240 250 Z"/>
+    <path d="M320 175 C290 155, 285 115, 315 90 C335 120, 338 155, 320 175 Z"/>
+    <path d="M180 300 C150 280, 145 240, 175 215 C195 245, 198 280, 180 300 Z"/>
+    <path d="M400 110 C370 90, 365 50, 395 25 C415 55, 418 90, 400 110 Z"/>
+  </g>
+
+  <!-- leaf veins -->
+  <g stroke="#2E1B12" stroke-width="1" opacity="0.5" fill="none">
+    <path d="M238 168 L238 245"/>
+    <path d="M318 93 L318 170"/>
+    <path d="M178 218 L178 296"/>
+    <path d="M398 28 L398 106"/>
+  </g>
+
+  <!-- coffee cherries, clustered, no faces -->
+  <g stroke="#2E1B12" stroke-width="1.5">
+    <circle cx="270" cy="215" r="15" fill="#A8522E"/>
+    <circle cx="295" cy="230" r="13" fill="#8C3F22"/>
+    <circle cx="355" cy="135" r="15" fill="#A8522E"/>
+    <circle cx="380" cy="150" r="13" fill="#8C3F22"/>
+    <circle cx="150" cy="265" r="15" fill="#8C3F22"/>
+    <circle cx="175" cy="280" r="13" fill="#A8522E"/>
+  </g>
+  <g stroke="#EFE2CC" stroke-width="1" opacity="0.7" fill="none">
+    <path d="M270 202 V228"/>
+    <path d="M295 219 V241"/>
+    <path d="M355 122 V148"/>
+    <path d="M380 139 V161"/>
+    <path d="M150 252 V278"/>
+    <path d="M175 269 V291"/>
+  </g>
+
+  <text x="300" y="380" font-family="'JetBrains Mono', monospace" font-size="16" fill="#2E1B12" text-anchor="middle" letter-spacing="1">SINGLE ORIGIN</text>
+</svg>

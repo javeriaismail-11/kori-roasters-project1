@@ -1,0 +1,35 @@
+<svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="brewTitle">
+  <title id="brewTitle">A line illustration of a pour-over dripper resting on a glass carafe</title>
+  <rect width="600" height="400" fill="#EFE2CC"/>
+
+  <!-- carafe body -->
+  <path d="M240 250 L360 250 L352 340 C352 358, 248 358, 248 340 Z"
+        fill="none" stroke="#2E1B12" stroke-width="3"/>
+  <path d="M248 300 L352 300 L347 338 C347 350, 253 350, 253 338 Z"
+        fill="#A8522E" opacity="0.85"/>
+
+  <!-- carafe handle -->
+  <path d="M360 265 C395 265, 395 320, 360 320" fill="none" stroke="#2E1B12" stroke-width="4"/>
+
+  <!-- dripper cone, refined v-shape -->
+  <path d="M232 250 L368 250 L300 175 Z" fill="none" stroke="#2E1B12" stroke-width="3"/>
+  <path d="M245 250 L355 250 L300 190 Z" fill="#8C7C6B" opacity="0.35"/>
+
+  <!-- filter texture, thin fold lines -->
+  <g stroke="#2E1B12" stroke-width="1" opacity="0.4">
+    <path d="M300 195 L260 246"/>
+    <path d="M300 195 L340 246"/>
+  </g>
+
+  <!-- pour kettle spout, minimal suggestion -->
+  <path d="M300 90 L300 165" stroke="#2E1B12" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="300" cy="80" r="9" fill="none" stroke="#2E1B12" stroke-width="3"/>
+
+  <!-- droplets, subtle -->
+  <g fill="#A8522E">
+    <ellipse cx="298" cy="140" rx="4" ry="7"/>
+    <ellipse cx="304" cy="160" rx="3" ry="6"/>
+  </g>
+
+  <text x="300" y="380" font-family="'JetBrains Mono', monospace" font-size="15" fill="#2E1B12" text-anchor="middle" letter-spacing="1">92&#176;C POUR</text>
+</svg>

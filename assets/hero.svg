@@ -1,0 +1,40 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="heroTitle">
+  <title id="heroTitle">A minimalist line illustration of a coffee cup on a saucer with gentle steam rising</title>
+  <rect width="800" height="600" fill="#F6EFE4"/>
+  <circle cx="560" cy="180" r="220" fill="#EFE2CC"/>
+
+  <ellipse cx="400" cy="452" rx="185" ry="16" fill="#DCCEB4" opacity="0.6"/>
+
+  <path d="M225 420 C225 442, 300 458, 400 458 C500 458, 575 442, 575 420 L560 400 C540 415, 470 424, 400 424 C330 424, 260 415, 240 400 Z" fill="none" stroke="#2E1B12" stroke-width="2.5"/>
+
+  <path d="M270 235 L530 235 L505 385 C505 405, 460 420, 400 420 C340 420, 295 405, 295 385 Z"
+        fill="#A8522E" opacity="0.92"/>
+  <path d="M270 235 L530 235 L505 385 C505 405, 460 420, 400 420 C340 420, 295 405, 295 385 Z"
+        fill="none" stroke="#2E1B12" stroke-width="2.5"/>
+
+  <ellipse cx="400" cy="235" rx="130" ry="20" fill="#3B2216"/>
+  <ellipse cx="400" cy="231" rx="122" ry="16" fill="#5C3320"/>
+
+  <path d="M528 268 C595 268, 600 345, 535 355" fill="none" stroke="#2E1B12" stroke-width="10" stroke-linecap="round"/>
+  <path d="M528 268 C595 268, 600 345, 535 355" fill="none" stroke="#A8522E" stroke-width="4" stroke-linecap="round"/>
+
+  <path d="M360 200 C348 175, 372 158, 358 130 C348 112, 366 96, 356 74"
+        stroke="#8C7C6B" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.75"/>
+  <path d="M410 200 C398 175, 422 158, 408 130 C398 112, 416 96, 406 74"
+        stroke="#8C7C6B" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.55"/>
+
+  <g stroke="#2E1B12" stroke-width="1.5" fill="#3B2216">
+    <g transform="translate(150 480) rotate(18)">
+      <ellipse cx="0" cy="0" rx="22" ry="13"/>
+      <path d="M0 -13 C4 -6, 4 6, 0 13" fill="none" stroke="#A8522E" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(200 505) rotate(-10)">
+      <ellipse cx="0" cy="0" rx="22" ry="13"/>
+      <path d="M0 -13 C4 -6, 4 6, 0 13" fill="none" stroke="#A8522E" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(640 500) rotate(-22)">
+      <ellipse cx="0" cy="0" rx="22" ry="13"/>
+      <path d="M0 -13 C4 -6, 4 6, 0 13" fill="none" stroke="#A8522E" stroke-width="1.5"/>
+    </g>
+  </g>
+</svg>
